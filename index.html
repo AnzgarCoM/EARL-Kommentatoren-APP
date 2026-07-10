@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Velocity Broadcast – Kommentatorenportal</title>
+<link rel="icon" href="data:,">
 <style>
 :root{--bg:#07090d;--panel:#10141b;--panel2:#171c25;--line:#2b3340;--red:#e10600;--red2:#ff3b34;--gold:#d8b35d;--text:#f5f7fb;--muted:#9ca7b5;--green:#2ecc71;--blue:#3d8be6;--orange:#ff9f43}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0,rgba(225,6,0,.14),transparent 30%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}button,input,select,textarea{font:inherit}.hidden{display:none!important}.muted{color:var(--muted)}.small{font-size:12px}.btn{border:1px solid var(--line);background:var(--panel2);color:#fff;border-radius:8px;padding:9px 13px;font-weight:800;cursor:pointer}.btn:hover{border-color:#697383;transform:translateY(-1px)}.btn-primary{background:linear-gradient(135deg,var(--red2),var(--red));border-color:var(--red)}.btn-danger{color:#ffaaa6;border-color:var(--red);background:rgba(225,6,0,.12)}.btn-gold{color:#171006;background:linear-gradient(135deg,#f4d47c,var(--gold));border-color:var(--gold)}.btn-small{padding:6px 9px;font-size:12px}.actions{display:flex;gap:7px;flex-wrap:wrap}.login{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(90deg,rgba(5,6,9,.96),rgba(5,6,9,.72)),radial-gradient(circle at 80% 20%,rgba(225,6,0,.28),transparent 33%),#06070a}.login-card{width:min(470px,100%);padding:30px;background:rgba(13,16,22,.97);border:1px solid rgba(255,255,255,.12);border-radius:18px;box-shadow:0 25px 80px rgba(0,0,0,.55)}.brand{font-weight:950;letter-spacing:1.3px;font-size:24px}.brand span{color:var(--red2)}.notice{border:1px dashed var(--gold);border-radius:10px;padding:12px;background:rgba(216,179,93,.08);color:#efd58d}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted);font-weight:900}.field input,.field select,.field textarea{width:100%;background:#0b0f15;color:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 11px}.field textarea{min-height:92px;resize:vertical}.app{min-height:100vh}.side{position:fixed;inset:0 auto 0 0;width:270px;background:#0b0e13;border-right:1px solid var(--line);padding:18px 13px;display:flex;flex-direction:column;z-index:40}.side .brand{padding:7px 8px 18px;border-bottom:1px solid var(--line)}.userbox{margin:14px 5px;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:11px}.userbox b{display:block}.role{color:var(--gold);font-size:12px;font-weight:900}.nav-title{font-size:10px;color:#66707d;letter-spacing:1.4px;text-transform:uppercase;margin:17px 10px 6px}.nav button{width:100%;border:0;background:transparent;color:#b8c2cf;text-align:left;padding:10px;border-radius:8px;font-weight:800;cursor:pointer}.nav button:hover,.nav button.active{background:var(--panel2);color:#fff}.logout{margin-top:auto}.main{margin-left:270px}.top{height:68px;position:sticky;top:0;z-index:30;background:rgba(8,10,14,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 22px}.top h1{font-size:19px;margin:0}.content{padding:22px;max-width:1550px}.grid{display:grid;gap:15px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.card,.panel{background:linear-gradient(180deg,var(--panel),#0d1117);border:1px solid var(--line);border-radius:13px;padding:17px}.card:before,.panel:before{content:"";display:block;height:2px;background:linear-gradient(90deg,var(--red),var(--gold));margin:-17px -17px 15px;border-radius:13px 13px 0 0;opacity:.7}.stat{font-size:31px;font-weight:950;color:var(--gold)}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}.toolbar input,.toolbar select{max-width:330px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:11px}.data-table{width:100%;min-width:900px;border-collapse:collapse;background:var(--panel)}.data-table th,.data-table td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.data-table th{background:#0c1016;color:#8f9aa8;font-size:11px;text-transform:uppercase;letter-spacing:.5px}.data-table tr:hover td{background:rgba(255,255,255,.02)}.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 8px;font-size:11px;font-weight:900}.b-green{color:#8de8b4;border-color:var(--green)}.b-red{color:#ffaaa6;border-color:var(--red)}.b-gold{color:#efd58d;border-color:var(--gold)}.b-blue{color:#a8d1ff;border-color:var(--blue)}.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.78);display:grid;place-items:center;padding:18px;z-index:100}.modal{width:min(920px,100%);max-height:92vh;overflow:auto;background:#10141b;border:1px solid var(--line);border-radius:15px;padding:20px}.modal-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.close{background:none;border:0;color:#fff;font-size:28px;cursor:pointer}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.toast{position:fixed;right:18px;bottom:18px;background:#171c25;border:1px solid var(--gold);padding:12px 15px;border-radius:9px;z-index:200;font-weight:800}.race-card{display:grid;gap:10px}.race-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.race-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.meta{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:10px}.meta span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase}.meta b{display:block;margin-top:4px}.check-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.check-item{display:flex;align-items:center;gap:10px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:10px}.check-item input{width:auto}.mobile{display:none}.empty{padding:30px;text-align:center;color:var(--muted)}
@@ -60,7 +61,9 @@ const auth=firebase.auth();
 const firestore=firebase.firestore();
 const creatorApp=firebase.initializeApp(firebaseConfig,'userCreator');
 const creatorAuth=creatorApp.auth();
-const APP_DATA_REF=firestore.collection('appData').doc('main');
+const COLLECTIONS={users:'users',commentators:'commentators',drivers:'drivers',tracks:'tracks',races:'races',registrations:'registrations',settings:'settings'};
+const MAIN_ADMIN_EMAIL='anzgarwolf@gmail.com';
+const MAIN_ADMIN_NAME='Anzgar Wolf';
 const TEAM_OPTIONS=['Red Bull Racing','Ferrari','Mercedes','McLaren','Aston Martin','Alpine','Williams','Racing Bulls','Audi','Haas','Cadillac'];
 const TRACK_SEED=[
 ['Bahrain International Circuit','Bahrain','5,412 km','57','3'],['Jeddah Corniche Circuit','Saudi-Arabien','6,174 km','50','3'],['Albert Park Circuit','Australien','5,278 km','58','4'],['Suzuka International Racing Course','Japan','5,807 km','53','1'],['Shanghai International Circuit','China','5,451 km','56','2'],['Miami International Autodrome','USA','5,412 km','57','3'],['Autodromo Enzo e Dino Ferrari','Italien','4,909 km','63','1'],['Circuit de Monaco','Monaco','3,337 km','78','1'],['Circuit de Barcelona-Catalunya','Spanien','4,657 km','66','2'],['Circuit Gilles-Villeneuve','Kanada','4,361 km','70','2'],['Red Bull Ring','Österreich','4,318 km','71','3'],['Silverstone Circuit','Großbritannien','5,891 km','52','2'],['Circuit de Spa-Francorchamps','Belgien','7,004 km','44','2'],['Hungaroring','Ungarn','4,381 km','70','2'],['Circuit Zandvoort','Niederlande','4,259 km','72','2'],['Autodromo Nazionale Monza','Italien','5,793 km','53','2'],['Baku City Circuit','Aserbaidschan','6,003 km','51','2'],['Marina Bay Street Circuit','Singapur','4,940 km','62','3'],['Circuit of the Americas','USA','5,513 km','56','2'],['Autódromo Hermanos Rodríguez','Mexiko','4,304 km','71','3'],['Interlagos','Brasilien','4,309 km','71','2'],['Las Vegas Strip Circuit','USA','6,201 km','50','2'],['Lusail International Circuit','Katar','5,419 km','57','1'],['Yas Marina Circuit','VAE','5,281 km','58','2']
@@ -88,19 +91,82 @@ const uid=prefix=>prefix+'_'+Date.now()+'_'+Math.floor(Math.random()*10000);
 function deepClone(x){return JSON.parse(JSON.stringify(x));}
 function migrateDatabase(data){const d={...deepClone(DEFAULT_DB),...data};d.users=Array.isArray(d.users)?d.users:[];d.commentators=Array.isArray(d.commentators)?d.commentators:[];d.drivers=Array.isArray(d.drivers)?d.drivers:[];d.tracks=Array.isArray(d.tracks)&&d.tracks.length?d.tracks:deepClone(DEFAULT_DB.tracks);d.races=Array.isArray(d.races)?d.races:[];d.races=d.races.map(r=>({...r,qualifyingTime:'20:00',raceTime:'20:00',distance:'50 %',game:'F1 25',cars:'2026er Autos',commentatorIds:Array.isArray(r.commentatorIds)?r.commentatorIds:[],registrations:Array.isArray(r.registrations)?r.registrations:[]}));return d;}
 function dataPayload(){const copy=deepClone(db);delete copy.users;return copy;}
+async function readCollection(name){
+  const snap=await firestore.collection(name).get();
+  return snap.docs.map(d=>({id:d.id,...d.data()}));
+}
+async function writeCollection(name,items){
+  const ref=firestore.collection(name);
+  const existing=await ref.get();
+  const operations=[];
+  existing.docs.forEach(d=>operations.push({type:'delete',ref:d.ref}));
+  items.forEach(item=>{
+    const clean=deepClone(item); const id=clean.id||uid(name.slice(0,3)); delete clean.id;
+    operations.push({type:'set',ref:ref.doc(id),data:clean});
+  });
+  for(let i=0;i<operations.length;i+=450){
+    const batch=firestore.batch();
+    for(const op of operations.slice(i,i+450)){
+      if(op.type==='delete')batch.delete(op.ref);else batch.set(op.ref,op.data);
+    }
+    await batch.commit();
+  }
+}
+function flattenRegistrations(races){
+  const list=[];
+  races.forEach(r=>(r.registrations||[]).forEach(reg=>list.push({
+    id:reg.id||('reg_'+r.id+'_'+reg.driverId),raceId:r.id,driverId:reg.driverId,
+    status:reg.status||'Angemeldet',grid:reg.grid||'',note:reg.note||''
+  })));
+  return list;
+}
+function hydrateRaces(races,registrations){
+  return races.map(r=>({...r,registrations:registrations.filter(x=>x.raceId===r.id).map(x=>({id:x.id,driverId:x.driverId,status:x.status||'Angemeldet',grid:x.grid||'',note:x.note||''}))}));
+}
+async function seedCollectionIfEmpty(name,items){
+  const snap=await firestore.collection(name).limit(1).get();
+  if(!snap.empty||!items.length)return false;
+  await writeCollection(name,items);
+  return true;
+}
+async function ensureBaseData(){
+  const defaults=migrateDatabase(DEFAULT_DB);
+  const defaultRaces=defaults.races.map(r=>{const c=deepClone(r);delete c.registrations;return c;});
+  await seedCollectionIfEmpty(COLLECTIONS.commentators,defaults.commentators);
+  await seedCollectionIfEmpty(COLLECTIONS.drivers,defaults.drivers);
+  await seedCollectionIfEmpty(COLLECTIONS.tracks,defaults.tracks);
+  await seedCollectionIfEmpty(COLLECTIONS.races,defaultRaces);
+  await seedCollectionIfEmpty(COLLECTIONS.registrations,flattenRegistrations(defaults.races));
+  await firestore.collection(COLLECTIONS.settings).doc('portal').set({
+    initialized:true,version:10,mainAdminEmail:MAIN_ADMIN_EMAIL,mainAdminName:MAIN_ADMIN_NAME,
+    qualifyingDay:'Montag',qualifyingTime:'20:00',raceDay:'Dienstag',raceTime:'20:00',
+    distance:'50 %',game:'F1 25',cars:'2026er Autos',updatedAt:firebase.firestore.FieldValue.serverTimestamp()
+  },{merge:true});
+}
 async function loadDatabase(){
-  const [dataSnap,userSnap]=await Promise.all([APP_DATA_REF.get(),firestore.collection('users').get()]);
-  if(dataSnap.exists){db=migrateDatabase(dataSnap.data());}
-  else{db=migrateDatabase(DEFAULT_DB);await APP_DATA_REF.set(dataPayload());}
-  db.users=userSnap.docs.map(doc=>({id:doc.id,...doc.data()}));
+  await ensureBaseData();
+  const [users,commentators,drivers,tracks,races,registrations]=await Promise.all([
+    readCollection(COLLECTIONS.users),readCollection(COLLECTIONS.commentators),readCollection(COLLECTIONS.drivers),
+    readCollection(COLLECTIONS.tracks),readCollection(COLLECTIONS.races),readCollection(COLLECTIONS.registrations)
+  ]);
+  db=migrateDatabase({users,commentators,drivers,tracks,races:hydrateRaces(races,registrations)});
   dataReady=true;
   return db;
 }
 async function saveDatabase(){
-  try{await APP_DATA_REF.set({...dataPayload(),updatedAt:firebase.firestore.FieldValue.serverTimestamp()});}
-  catch(error){console.error('Firestore speichern fehlgeschlagen',error);showToast('Speichern in Firebase fehlgeschlagen: '+error.message);throw error;}
+  try{
+    const races=db.races.map(r=>{const c=deepClone(r);delete c.registrations;return c;});
+    await Promise.all([
+      writeCollection(COLLECTIONS.commentators,db.commentators),
+      writeCollection(COLLECTIONS.drivers,db.drivers),
+      writeCollection(COLLECTIONS.tracks,db.tracks),
+      writeCollection(COLLECTIONS.races,races),
+      writeCollection(COLLECTIONS.registrations,flattenRegistrations(db.races))
+    ]);
+    await firestore.collection(COLLECTIONS.settings).doc('portal').set({updatedAt:firebase.firestore.FieldValue.serverTimestamp(),version:10},{merge:true});
+  }catch(error){console.error('Firestore speichern fehlgeschlagen',error);showToast('Speichern in Firebase fehlgeschlagen: '+firebaseErrorText(error));throw error;}
 }
-async function refreshUsers(){const snap=await firestore.collection('users').get();db.users=snap.docs.map(doc=>({id:doc.id,...doc.data()}));}
+async function refreshUsers(){db.users=await readCollection(COLLECTIONS.users);}
 function showToast(message){$('toastRoot').innerHTML='<div class="toast">'+esc(message)+'</div>';setTimeout(()=>{$('toastRoot').innerHTML='';},2600);}
 function openModal(html){$('modalRoot').innerHTML='<div class="modal-bg" onclick="if(event.target===this)closeModal()"><div class="modal">'+html+'</div></div>';}
 function closeModal(){$('modalRoot').innerHTML='';}
@@ -112,21 +178,34 @@ async function handleLogin(){
   catch(error){console.error(error);$('loginMessage').textContent='Login fehlgeschlagen: '+firebaseErrorText(error);}
 }
 async function handleLogout(){await auth.signOut();}
-function firebaseErrorText(error){const code=error&&error.code||'';if(code.includes('invalid-credential')||code.includes('wrong-password')||code.includes('user-not-found'))return 'E-Mail oder Passwort ist falsch.';if(code.includes('too-many-requests'))return 'Zu viele Versuche. Bitte später erneut versuchen.';if(code.includes('email-already-in-use'))return 'Diese E-Mail-Adresse wird bereits verwendet.';if(code.includes('weak-password'))return 'Das Passwort muss mindestens sechs Zeichen besitzen.';return error.message||'Unbekannter Firebase-Fehler.';}
+function firebaseErrorText(error){const code=error&&error.code||'';if(code.includes('invalid-credential')||code.includes('wrong-password')||code.includes('user-not-found'))return 'E-Mail oder Passwort ist falsch.';if(code.includes('too-many-requests'))return 'Zu viele Versuche. Bitte später erneut versuchen.';if(code.includes('email-already-in-use'))return 'Diese E-Mail-Adresse wird bereits verwendet.';if(code.includes('weak-password'))return 'Das Passwort muss mindestens sechs Zeichen besitzen.';if(code.includes('permission-denied'))return 'Firestore-Zugriff verweigert. Prüfe, ob die aktuellen Regeln veröffentlicht wurden und ob du mit der Hauptadmin-E-Mail angemeldet bist.';return error.message||'Unbekannter Firebase-Fehler.';}
 async function activateSession(firebaseUser){
-  await loadDatabase();
-  let profileSnap=await firestore.collection('users').doc(firebaseUser.uid).get();
+  const email=(firebaseUser.email||'').toLowerCase();
+  const userRef=firestore.collection('users').doc(firebaseUser.uid);
+  let profileSnap=await userRef.get();
+
+  // Sicherer Erststart: Nur die festgelegte Hauptadmin-E-Mail darf ihr eigenes
+  // Rollenprofil automatisch anlegen. Erst danach werden Portal-Daten geladen.
   if(!profileSnap.exists){
-    const profiles=await firestore.collection('users').limit(1).get();
-    if(profiles.empty){
-      await firestore.collection('users').doc(firebaseUser.uid).set({name:firebaseUser.displayName||firebaseUser.email.split('@')[0],email:firebaseUser.email,role:'admin',active:true,createdAt:firebase.firestore.FieldValue.serverTimestamp()});
-      profileSnap=await firestore.collection('users').doc(firebaseUser.uid).get();
-    }else throw new Error('Für diesen Firebase-Benutzer existiert kein Rollenprofil.');
+    if(email!==MAIN_ADMIN_EMAIL){
+      throw new Error('Für diesen Firebase-Benutzer existiert noch kein Rollenprofil. Bitte den Zugang zuerst durch den Hauptadmin Anzgar Wolf anlegen.');
+    }
+    await userRef.set({
+      name:MAIN_ADMIN_NAME,
+      email,
+      role:'admin',
+      active:true,
+      createdAt:firebase.firestore.FieldValue.serverTimestamp()
+    });
+    profileSnap=await userRef.get();
   }
+
   const profile={id:firebaseUser.uid,...profileSnap.data()};
   if(profile.active!==true)throw new Error('Dieser Zugang ist gesperrt.');
   if(!['admin','commentator'].includes(profile.role))throw new Error('Ungültige Benutzerrolle.');
-  currentUser=profile;await refreshUsers();
+
+  currentUser=profile;
+  await loadDatabase();
   $('loginMessage').textContent='';$('loginView').classList.add('hidden');$('appView').classList.remove('hidden');
   $('userName').textContent=profile.name||firebaseUser.email;$('userRole').textContent=profile.role==='admin'?'Admin & Kommentator':'Kommentator';$('userEmail').textContent=firebaseUser.email;
   renderNavigation();renderView('dashboard');
@@ -202,10 +281,10 @@ async function saveUser(id){
     await refreshUsers();closeModal();renderView('users');showToast('Firebase-Zugang gespeichert.');
   }catch(error){console.error(error);showToast(firebaseErrorText(error));}
 }
-function renderBackup(){return '<div class="grid g2"><div class="panel"><h2>Backup exportieren</h2><p class="muted">Exportiert Rollenprofile, Kommentatoren, Fahrer, Strecken, Rennen und Rennanmeldungen als JSON-Datei.</p><button class="btn btn-primary" onclick="exportBackup()">Backup herunterladen</button></div><div class="panel"><h2>Backup importieren</h2><p class="muted">Beim Import werden die zentralen Firestore-Daten vollständig ersetzt. Benutzerkonten aus Firebase Authentication bleiben erhalten.</p><div class="field"><label>Backup-Datei</label><input id="backupFile" type="file" accept="application/json,.json"></div><div class="actions"><button class="btn btn-gold" onclick="importBackup()">Backup laden</button><button class="btn btn-danger" onclick="resetDatabase()">Demo-Daten wiederherstellen</button></div></div></div>';}
-function exportBackup(){const payload={application:'Velocity Broadcast Kommentatorenportal',version:6,createdAt:new Date().toISOString(),data:db};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download='velocity-broadcast-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(link);link.click();link.remove();URL.revokeObjectURL(url);showToast('Backup wurde heruntergeladen.');}
-function importBackup(){const input=$('backupFile');const file=input.files&&input.files[0];if(!file){showToast('Bitte zuerst eine Backup-Datei auswählen.');return;}const reader=new FileReader();reader.onload=async()=>{try{const parsed=JSON.parse(reader.result);const imported=parsed.data||parsed;if(!Array.isArray(imported.users)||!Array.isArray(imported.races)||!Array.isArray(imported.drivers))throw new Error('Ungültige Struktur');db=migrateDatabase(imported);await saveDatabase();for(const u of (imported.users||[])){if(u.id)await firestore.collection('users').doc(u.id).set({name:u.name||'',email:u.email||'',role:u.role||'commentator',active:u.active!==false},{merge:true});}await refreshUsers();renderView('dashboard');showToast('Backup erfolgreich in Firebase geladen.');}catch(e){console.error(e);showToast('Die Backup-Datei ist ungültig.');}};reader.readAsText(file);}
-async function resetDatabase(){if(!confirm('Alle zentralen Portal-Daten durch die Grunddaten ersetzen?'))return;db=migrateDatabase(DEFAULT_DB);db.users=deepClone(db.users);await saveDatabase();renderView('dashboard');showToast('Grunddaten in Firebase wiederhergestellt.');}
+function renderBackup(){return '<div class="grid g2"><div class="panel"><h2>Backup exportieren</h2><p class="muted">Exportiert Rollenprofile, Kommentatoren, Fahrer, Strecken, Rennen und Rennanmeldungen als JSON-Datei.</p><button class="btn btn-primary" onclick="exportBackup()">Backup herunterladen</button></div><div class="panel"><h2>Backup importieren</h2><p class="muted">Beim Import werden Fahrer, Kommentatoren, Strecken, Rennen und Anmeldungen in den getrennten Firestore-Collections vollständig ersetzt. Benutzerkonten aus Firebase Authentication bleiben erhalten.</p><div class="field"><label>Backup-Datei</label><input id="backupFile" type="file" accept="application/json,.json"></div><div class="actions"><button class="btn btn-gold" onclick="importBackup()">Backup laden</button><button class="btn btn-danger" onclick="resetDatabase()">Demo-Daten wiederherstellen</button></div></div></div>';}
+function exportBackup(){const payload={application:'Velocity Broadcast Kommentatorenportal',version:10,createdAt:new Date().toISOString(),data:db};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download='velocity-broadcast-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(link);link.click();link.remove();URL.revokeObjectURL(url);showToast('Backup wurde heruntergeladen.');}
+function importBackup(){const input=$('backupFile');const file=input.files&&input.files[0];if(!file){showToast('Bitte zuerst eine Backup-Datei auswählen.');return;}const reader=new FileReader();reader.onload=async()=>{try{const parsed=JSON.parse(reader.result);const imported=parsed.data||parsed;if(!Array.isArray(imported.races)||!Array.isArray(imported.drivers)||!Array.isArray(imported.tracks))throw new Error('Ungültige Struktur');db=migrateDatabase(imported);await saveDatabase();for(const u of (imported.users||[])){if(u.id)await firestore.collection('users').doc(u.id).set({name:u.name||'',email:u.email||'',role:u.role||'commentator',active:u.active!==false},{merge:true});}await refreshUsers();renderView('dashboard');showToast('Backup erfolgreich in Firebase geladen.');}catch(e){console.error(e);showToast('Die Backup-Datei ist ungültig.');}};reader.readAsText(file);}
+async function resetDatabase(){if(!confirm('Alle zentralen Portal-Daten durch die Grunddaten ersetzen?'))return;const users=deepClone(db.users);db=migrateDatabase(DEFAULT_DB);db.users=users;await saveDatabase();renderView('dashboard');showToast('Grunddaten in Firebase wiederhergestellt.');}
 async function deleteRecord(collection,id){
   if(collection==='users'&&id===currentUser.id){showToast('Der aktuell angemeldete Benutzer kann nicht gelöscht werden.');return;}
   if(!confirm('Eintrag wirklich löschen?'))return;
